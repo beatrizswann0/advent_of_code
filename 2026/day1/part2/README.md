@@ -1,3 +1,3 @@
-# Part 2
+# Finding the Three Least Frequent IDs
 
-It is just the same thing but with the least frequency rate
+It uses the same mechanism as the 1st part, but looking for the smallest frequency rate.
