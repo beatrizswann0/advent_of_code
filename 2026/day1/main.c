@@ -31,14 +31,6 @@ int main() {
     // read IDs from the file
     while (fscanf/*reads and put in id*/(file, "%31s"/*limits reading to 31 carcters leaving space for \0*/, id) == 1) {
 
-        // check if the ID has exactly 3 digits
-        if (strlen(id) != 3 ||
-            !isdigit((unsigned char)id[0]) ||
-            !isdigit((unsigned char)id[1]) ||
-            !isdigit((unsigned char)id[2])) {
-            continue;
-        }
-
         // convert the ID into an integer
         /* 
         
